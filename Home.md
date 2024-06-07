@@ -126,7 +126,7 @@ Docker will update itself when you run the system update commands from the `A se
 We now want to run the image of this GitHub repository in a Docker container. This is real easy as it is already baked and uploaded to Docker Hub. So just prepare some directories for dynamic data like game saves and server settings, grab and run it.
 
 ### Prepare the directory structure for dynamic data
-A Docker container is running a static operating system + the minimum of apps to get the SOTF server running. It cannot store any data. The whole container is always rwad-only.
+A Docker container is running a static operating system + the minimum of apps to get the SOTF server running. It cannot store any data. The whole container is always read-only.
 
 Because of this you must define a space where the container can store data which persist after a container restart.
 
