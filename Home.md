@@ -2,7 +2,10 @@
 You want to run your own SOTF server? Here you should find everything to get you started. English is not my native language. So, any feedback about wording is very welcome!
 
 ## 🛠️ Requirements
-You need a Docker host which usually is a linux server of some kind.
+You need a Docker host which usually is a linux server of some kind. You can rent one, install one as a virtual machine (or WSL on Windows). Make sure it meets at least these specs:
+- 8 GB RAM
+- 4 Core CPU with at least 2 GHz
+- 4 GB hard disk space
 
 ### A server
 We recommend latest Ubuntu LTS version. The following tutorial is tested for this distribution. Managing docker installation and setup requires root permission. This is what `sudo` does: Run a command with root permissions.
@@ -190,6 +193,8 @@ services:
 ```
 This will define one container with the name `sotf-server` which is being built with the image `jammsen/sons-of-the-forest-dedicated-server`. It will restart when crashed, update on start, use the given UDP ports and use the three folders which were created before. These folders are mounted into the file system of the container.
 
+🔥 You also see that this container expects incoming connections on the UDP ports 8766, 27016 and 9700. Make sure your firewall (if any) is allowing this.
+
 
 ### FIRST START!
 Now you are ready to start it for the first time. It will take a bit because is has to download/update some additional tools like Steam command line and Wine emulator. To see this in action just start the composition with active console output:
@@ -277,4 +282,4 @@ sudo docker-compose down
 # Get last 30 log lines of each running container and get all log lines while it is running
 docker-compose logs --tail 30 --follow
 ```
-🛠️🥇⏯️
+🛠️🥇⏯️🔥
