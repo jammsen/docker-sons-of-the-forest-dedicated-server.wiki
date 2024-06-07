@@ -253,7 +253,7 @@ Change the server's name and password at least.
 You also may be interested in this config file: `nano /home/your-user-name/docker/sotf/sonsoftheforest/userdata/SonsGameSettings.cfg`
 In here you can change tree growth ratio and if structures can be destroyed.
 
-## Start / Stop / Check the server
+## ⏯️ Start / Stop / Check the server
 When you finished all the steps before you have your production ready SOTF server. Congratulations!
 ```sh
 # All these commands must be executed in the directory which holds the docker-compose.yml file
@@ -268,4 +268,4 @@ sudo docker-compose down
 # Get last 30 log lines of each running container and get all log lines while it is running
 docker-compose logs --tail 30 --follow
 ```
-🛠️🥇
+🛠️🥇⏯️
