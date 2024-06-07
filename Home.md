@@ -4,6 +4,7 @@ You want to run your own SOTF server? Here you should find everything to get you
 ## Requirements
 You need a Docker host which usually is a linux server of some kind.
 
+### A server
 We recommend latest Ubuntu LTS version. The following tutorial is tested for this distribution. Managing docker installation and setup requires root permission. This is what `sudo` does: Run a command with root permissions.
 
 To get your operating system and all installed packages up to date, use this command:
@@ -14,13 +15,13 @@ apt update && apt -y full-upgrade && apt -y autoremove && reboot
 ```
 Do this until it states that there are no more updates.
 
-## Installation nano (a text file editor)
+### Installation nano (a text file editor)
 You need a text file editor. We recommend `nano`. Install it like this:
 ```sh
 sudo apt install nano
 ```
 
-## Installation Docker
+### Installation Docker
 Find [Docker official docs](https://docs.docker.com/engine/install/ubuntu/) on their website.
 
 1. Check if Docker Engine is already installed. You can do this by running the following command in the terminal:
@@ -117,6 +118,8 @@ For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
 That's all for Docker and Docker Compose! You now can run any container from [Docker Hub](https://hub.docker.com/).
+
+Docker will update itself when you run the system update commands from the `A server` chapter from now on.
 
 
 ## Run SOTF Container
