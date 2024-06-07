@@ -1,7 +1,7 @@
 # Sons of the Forest - Dedicated Server - Docker Image
 You want to run your own SOTF server? Here you should find everything to get you started. English is not my native language. So, any feedback about wording is very welcome!
 
-## Requirements
+## 🛠️ Requirements
 You need a Docker host which usually is a linux server of some kind.
 
 ### A server
@@ -122,7 +122,7 @@ That's all for Docker and Docker Compose! You now can run any container from [Do
 Docker will update itself when you run the system update commands from the `A server` chapter from now on.
 
 
-## Run SOTF Container
+## 🥇 1st Start of the SOTF container
 We now want to run the image of this GitHub repository in a Docker container. This is real easy as it is already baked and uploaded to Docker Hub. So just prepare some directories for dynamic data like game saves and server settings, grab and run it.
 
 ### Prepare the directory structure for dynamic data
@@ -268,3 +268,4 @@ sudo docker-compose down
 # Get last 30 log lines of each running container and get all log lines while it is running
 docker-compose logs --tail 30 --follow
 ```
+🛠️🥇
