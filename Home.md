@@ -256,7 +256,7 @@ In here you can change tree growth ratio and if structures can be destroyed.
 ## Start / Stop / Check the server
 When you finished all the steps before you have your production ready SOTF server. Congratulations!
 ```sh
-# All has to be done in the directory which holds the docker-compose.yml file
+# All these commands must be executed in the directory which holds the docker-compose.yml file
 cd /home/your-user-name/docker
 
 # Start the server and let it run in the background (detach)
