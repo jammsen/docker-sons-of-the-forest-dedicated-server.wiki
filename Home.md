@@ -200,7 +200,7 @@ Wait until you see that the server is up and running. Then press `Ctrl + C` to s
 ### Configure your server
 Edit the settings of your server with this command: `nano /home/your-user-name/docker/sotf/sonsoftheforest/userdata/dedicatedserver.cfg`
 
-It will lokk like this:
+It will look like this:
 ```json
 {
   "IpAddress": "0.0.0.0",
