@@ -1,5 +1,5 @@
 # Sons of the Forest - Dedicated Server - Docker Image
-You want to run your own SOTF server? Here you should find everything to get you started.
+You want to run your own SOTF server? Here you should find everything to get you started. English is not my native language. So, any feedback about wording is very welcome!
 
 ## Requirements
 You need a Docker host which usually is a linux server of some kind.
