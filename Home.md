@@ -253,8 +253,17 @@ Change the server's name and password at least.
 You also may be interested in this config file: `nano /home/your-user-name/docker/sotf/sonsoftheforest/userdata/SonsGameSettings.cfg`
 In here you can change tree growth ratio and if structures can be destroyed.
 
+### Grant your user the right to control the composition (optional)
+
+By default a user is not allowed to do changes to docker nor control service status. If you want to make your user able to start/stop and debug the composition your user must become part of the group `docker`:
+```sh
+sudo usermod -aG docker your-user-name
+```
+
 ## ⏯️ Start / Stop / Check the server
 When you finished all the steps before you have your production ready SOTF server. Congratulations!
+
+If your user is member of the group `docker` you do not need `sudo` in front of the commands.
 ```sh
 # All these commands must be executed in the directory which holds the docker-compose.yml file
 cd /home/your-user-name/docker
