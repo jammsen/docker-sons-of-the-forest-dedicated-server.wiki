@@ -14,7 +14,7 @@ apt update && apt -y full-upgrade && apt -y autoremove && reboot
 ```
 Do this until it states that there are no more updates.
 
-## Installation of nano (a text file editor)
+## Installation nano (a text file editor)
 You need a text file editor. We recommend `nano`. Install it like this:
 ```sh
 sudo apt install nano
