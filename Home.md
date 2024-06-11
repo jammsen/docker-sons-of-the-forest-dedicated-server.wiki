@@ -150,7 +150,9 @@ your-user-name@your-server:/home/your-user-name# 🔲
 ```sh
 # Create a folder for all Docker data
 mkdir /home/your-user-name/docker
+# Create a folder for the container which runs the SOTF server
 mkdir /home/your-user-name/docker/sotf
+# Create the subfolders needed for dynamic data of the container
 mkdir /home/your-user-name/docker/sotf/sonsoftheforest
 mkdir /home/your-user-name/docker/sotf/steamcmd
 mkdir /home/your-user-name/docker/sotf/winedata
@@ -282,4 +284,3 @@ sudo docker-compose down
 # Get last 30 log lines of each running container and get all log lines while it is running
 docker-compose logs --tail 30 --follow
 ```
-🛠️🥇⏯️🔥
