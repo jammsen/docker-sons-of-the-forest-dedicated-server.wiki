@@ -202,7 +202,7 @@ This will define one container with the name `sotf-server` which is being built 
 Now you are ready to start it for the first time. It will take a bit because is has to download/update some additional tools like Steam command line and Wine emulator. To see this in action just start the composition with active console output:
 ```sh
 cd /home/your-user-name/docker
-sudo docker-compose up
+sudo docker compose up
 ```
 Wait until you see that the server is up and running. Then press `Ctrl + C` to shut it down. Your folders are now filled with the files we will adapt in the next step.
 
