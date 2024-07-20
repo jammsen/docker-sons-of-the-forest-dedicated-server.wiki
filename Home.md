@@ -3,7 +3,7 @@ You want to run your own SOTF server? Here you should find everything to get you
 
 ## 🛠️ Requirements
 You need a Docker host which usually is a linux server of some kind. You can rent one, install one as a virtual machine (or WSL on Windows). Make sure it meets at least these specs:
-- 8 GB RAM
+- 10 GB RAM (8 is not enough)
 - 4 Core CPU with at least 2 GHz
 - 4 GB hard disk space
 
