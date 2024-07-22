@@ -225,7 +225,7 @@ volumes:
 ```
 
 To access your files (e.g. save data) you can copy from/to the container. Make sure the container is stopped before doing any file transfers!
-```
+```sh
 # copy container files to host
 docker cp "$(docker ps -f name='sotf-server' --format '{{.ID}}'):/sonsoftheforest/userdata" path/on/host/machine/sotf-userdata
 # copy host files to container
