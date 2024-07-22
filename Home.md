@@ -124,12 +124,6 @@ That's all for Docker and Docker Compose! You now can run any container from [Do
 
 Docker will update itself when you run the system update commands from the `A server` chapter from now on.
 
-#### (Optional) docker commands without `sudo`
-If you want to run docker commands without sudo, you can add yourself to the `docker` group. You need to relogin to the shell for it to take effect.
-```sh
-sudo usermod -aG docker $(whoami)
-```
-
 ## 🥇 1st Start of the SOTF container
 We now want to run the image of this GitHub repository in a Docker container. This is real easy as it is already baked and uploaded to Docker Hub. So just prepare some directories for dynamic data like game saves and server settings, grab and run it.
 
