@@ -259,7 +259,10 @@ It will look like this:
 Change the server's name and password at least.
 You can change the last two if you are facing some restricted network environment. If `LanOnly` is set you must connect to your server by entering it's public ip in the game client.
 
-You also may be interested in this config file: `nano /home/your-user-name/docker/sotf/sonsoftheforest/userdata/SonsGameSettings.cfg`
+You also may be interested in this config file: 
+```
+nano /home/your-user-name/docker/sotf/sonsoftheforest/userdata/SonsGameSettings.cfg
+```
 In here you can change tree growth ratio and if structures can be destroyed.
 
 ### Grant your user the right to control the composition (optional)
