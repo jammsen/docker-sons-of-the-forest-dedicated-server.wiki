@@ -88,11 +88,11 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 ```
 5. Check if everything works with this test container. It will download the latest image named "hello-world" from Docker hub (image shop for Docker containers), create a container from it and run it:
 ```sh
-sudo docker run hello-world
+sudo docker run --rm hello-world
 ```
 It will output something like this:
 ```sh
-root@TEST2:/home# sudo docker run hello-world
+root@TEST2:/home# sudo docker run --rm hello-world
 Unable to find image 'hello-world:latest' locally
 latest: Pulling from library/hello-world
 c1ec31eb5944: Pull complete
@@ -124,6 +124,11 @@ That's all for Docker and Docker Compose! You now can run any container from [Do
 
 Docker will update itself when you run the system update commands from the `A server` chapter from now on.
 
+#### (Optional) docker commands without `sudo`
+If you want to run docker commands without sudo, you can add yourself to the `docker` group. You need to relogin to the shell for it to take effect.
+```sh
+sudo usermod -aG docker $(whoami)
+```
 
 ## 🥇 1st Start of the SOTF container
 We now want to run the image of this GitHub repository in a Docker container. This is real easy as it is already baked and uploaded to Docker Hub. So just prepare some directories for dynamic data like game saves and server settings, grab and run it.
