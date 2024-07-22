@@ -3,7 +3,7 @@ You want to run your own SOTF server? Here you should find everything to get you
 
 ## 🛠️ Requirements
 You need a Docker host which usually is a linux server of some kind. You can rent one, install one as a virtual machine (or WSL on Windows). Make sure it meets at least these specs:
-- 10 GB RAM (8 is not enough)
+- 10 GB RAM (8 sometimes is not enough)
 - 4 Core CPU with at least 2 GHz
 - 4 GB hard disk space
 
@@ -220,7 +220,6 @@ It will look like this:
   "ServerName": "A SOTF server",
   "MaxPlayers": 8,
   "Password": "some-password-needed-to-join",
-  "LanOnly": false,
   "SaveSlot": 1,
   "SaveMode": "Continue",
   "GameMode": "Normal",
@@ -253,10 +252,12 @@ It will look like this:
     "GameSetting.Survival.ReducedFoodInContainers": false,
     "GameSetting.Survival.SingleUseContainers": false
   },
+  "LanOnly": false,
   "SkipNetworkAccessibilityTest": false
 }
 ```
 Change the server's name and password at least.
+You can change the last two if you are facing some restricted network environment. If `LanOnly` is set you must connect to your server by entering it's public ip in the game client.
 You also may be interested in this config file: `nano /home/your-user-name/docker/sotf/sonsoftheforest/userdata/SonsGameSettings.cfg`
 In here you can change tree growth ratio and if structures can be destroyed.
 
