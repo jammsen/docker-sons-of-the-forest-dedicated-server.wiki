@@ -322,4 +322,11 @@ sudo docker-compose down
 
 # Get last 30 log lines of each running container and get all log lines while it is running
 docker-compose logs --tail 30 --follow
+
+# Get last 30 filtered log lines generated from game server (excluding debug logs)
+watch "docker-compose logs | grep '#DSL' | tail -n 30"
 ```
+
+Some more useful flags for `docker-compose logs`:
+- `-t` shows timestamps
+- `--no-log-prefix` hides the container name
