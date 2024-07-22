@@ -196,6 +196,41 @@ This will define one container with the name `sotf-server` which is being built 
 
 🔥 You also see that this container expects incoming connections on the UDP ports 8766, 27016 and 9700. Make sure your firewall (if any) is allowing this.
 
+#### Running on Windows (WSL2)
+To install Docker on Windows, the easiest route would be to install Docker Desktop. Follow the instructions [here](https://docs.docker.com/desktop/install/windows-install/) to install. With this method, Docker Desktop will also need to be running in the background. Alternatively, you can follow the instructions [here](https://gist.github.com/rwcitek/f2b6fb5baddf16f6dc1f277a5d9f8366) to install Docker without Docker Desktop on WSL2 (not officially supported).
+
+Also due to compatibility issues with mounting directories from an NTFS drive, you need to either mount directories within WSL (like above example, not from NTFS drives) or configure docker volumes in your compose file and mount them instead. 
+
+```yml
+version: '3.9'
+services:
+  sotf-server:
+    container_name: sotf-server
+    image: jammsen/sons-of-the-forest-dedicated-server
+    restart: unless-stopped
+    environment:
+      ALWAYS_UPDATE_ON_START: 1
+    ports:
+      - 8766:8766/udp
+      - 27016:27016/udp
+      - 9700:9700/udp
+    volumes:
+      - sotf-game:/sonsoftheforest
+      - sotf-steamcmd:/steamcmd
+      - sotf-winedata:/winedata
+volumes:
+  sotf-game:
+  sotf-steamcmd:
+  sotf-winedata:
+```
+
+To access your files (e.g. save data) you can copy from/to the container. Make sure the container is stopped before doing any file transfers!
+```
+# copy container files to host
+docker cp "$(docker ps -f name='sotf-server' --format '{{.ID}}'):/sonsoftheforest/userdata" path/on/host/machine/sotf-userdata
+# copy host files to container
+docker cp path/on/host/machine/sotf-userdata "$(docker ps -f name='sotf-server' --format '{{.ID}}'):/sonsoftheforest/userdata"
+```
 
 ### FIRST START!
 Now you are ready to start it for the first time. It will take a bit because is has to download/update some additional tools like Steam command line and Wine emulator. To see this in action just start the composition with active console output:
