@@ -197,7 +197,7 @@ This will define one container with the name `sotf-server` which is being built 
 🔥 You also see that this container expects incoming connections on the UDP ports 8766, 27016 and 9700. Make sure your firewall (if any) is allowing this.
 
 #### Running on Windows (WSL2)
-To install Docker on Windows, the easiest route would be to install Docker Desktop. Follow the instructions [here](https://docs.docker.com/desktop/install/windows-install/) to install. With this method, Docker Desktop will also need to be running in the background. Alternatively, you can follow the instructions [here](https://gist.github.com/rwcitek/f2b6fb5baddf16f6dc1f277a5d9f8366) to install Docker without Docker Desktop on WSL2 (not officially supported).
+To install Docker on Windows, the easiest route would be to install Docker Desktop. Follow the instructions [here](https://docs.docker.com/desktop/install/windows-install/) to install. With this method, Docker Desktop will also need to be running in the background.
 
 Also due to compatibility issues with mounting directories from an NTFS drive, you need to either mount directories within WSL (like above example, not from NTFS drives) or configure docker volumes in your compose file and mount them instead. 
 
