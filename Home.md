@@ -1,6 +1,13 @@
 # Sons of the Forest - Dedicated Server - Docker Image
 You want to run your own SOTF server? Here you should find everything to get you started. English is not my native language. So, any feedback about wording is very welcome!
 
+## Community Discord
+
+> [!TIP]
+> Do you want to chat with the community?
+>
+> **[Join us on Discord](https://discord.gg/7tacb9Q6tj)**
+
 ## 🛠️ Requirements
 You need a Docker host which usually is a linux server of some kind. You can rent one, install one as a virtual machine (or WSL on Windows). Make sure it meets at least these specs:
 - 10 GB RAM (8 sometimes is not enough)
