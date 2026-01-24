@@ -132,6 +132,12 @@ That's all for Docker and Docker Compose! You now can run any container from [Do
 Docker will update itself when you run the system update commands from the `A server` chapter from now on.
 
 ## 🥇 1st Start of the SOTF container
+
+> [!TIP]
+> If you have constant network connection errors on the same or remote machines, you might want to try to change the netowrk-mode via
+> "network_mode: host" and comment out all ports
+> I could solve the problem you might having based on network-namespace on the host system, by direct exposing the ports
+
 We now want to run the image of this GitHub repository in a Docker container. This is real easy as it is already baked and uploaded to Docker Hub. So just prepare some directories for dynamic data like game saves and server settings, grab and run it.
 
 ### Prepare the directory structure for dynamic data
